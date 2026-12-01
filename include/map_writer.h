@@ -35,7 +35,7 @@ inline std::string num2str(fp_num num)
 {
 	unsigned int l = fabs(num);
 	unsigned int decimals = (fabs(num)-l)*1000 + 0.5;
-	return (num<0?"-":"") + to_string(l) + "." + (decimals<100?"0":"") + (decimals<10?"0":"") + to_string(decimals);
+	return (num<0?"-":"") + ((decimals==1000) ? (to_string(l+1) + ".000") : (to_string(l) + "." + (decimals<100?"0":"") + (decimals<10?"0":"") + to_string(decimals)));
 }
 
 inline void write_grid_map_ad4(
