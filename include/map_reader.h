@@ -545,7 +545,7 @@ inline std::vector<fp_num> read_map_to_grid(
 			// subtract grid center
 			gx = map_x_center + map_x_dim * grid_spacing * ((i&1) ? 0.5 : -0.5) - grid_align[12];
 			gy = map_y_center + map_y_dim * grid_spacing * ((i&2) ? 0.5 : -0.5) - grid_align[13];
-			gz = map_z_center + map_x_dim * grid_spacing * ((i&4) ? 0.5 : -0.5) - grid_align[14];
+			gz = map_z_center + map_z_dim * grid_spacing * ((i&4) ? 0.5 : -0.5) - grid_align[14];
 			// rotate
 			ga = gx * grid_align[0] + gy * grid_align[1] + gz * grid_align[2];
 			gb = gx * grid_align[3] + gy * grid_align[4] + gz * grid_align[5];
